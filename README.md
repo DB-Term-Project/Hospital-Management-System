@@ -63,7 +63,7 @@ No package installation or build step is required.
    python -m http.server 8000
    ```
 
-3. Open [http://localhost:8000](http://localhost:8000) and sign in with one of the demo accounts.
+
 
 You can also open `index.html` directly in a browser.
 
