@@ -3,6 +3,7 @@
  
 
 > A connected workspace for the people and processes behind exceptional care.
+<div align="center">
 
 [![HTML](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -11,8 +12,10 @@
 
 **Explore:** [Features](#-features) · [Get started](#-get-started) · [Demo accounts](#-demo-accounts) · [Project structure](#-project-structure)
 
----
+</div>
 
+
+---
 ## 🏥 About
 
 MediCore is a responsive, browser-based hospital management **prototype**. It brings patient and operational information into a single interface, with dashboards and tools tailored to four demo roles: administrator, doctor, patient, and staff.
