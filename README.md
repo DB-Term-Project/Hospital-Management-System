@@ -105,7 +105,7 @@ location.reload();
 
 ## 🔒 Security and privacy
 
-MediCore is a front-end demonstration, not a production hospital information system. It does not provide server-side authentication, authorization, encrypted data storage, or a backend database. Use fictional data only.
+MediCore is a front-end demonstration, not a production hospital information system. It does not provide server-side authentication, authorization, encrypted data storage, or a backend database. 
 
 ---
 
