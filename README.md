@@ -16,13 +16,13 @@
 
 
 ---
-## 🏥 About
+## 🏥 ABOUT
 
 MediCore is a responsive, browser-based hospital management **prototype**. It brings patient and operational information into a single interface, with dashboards and tools tailored to four demo roles: administrator, doctor, patient, and staff.
 
 >  This project runs entirely in the browser. It has no backend or database server; records are stored in the browser and the included credentials are for demonstration only. 
 
-## ✨ Features
+## ✨ FEATURES
 
 - **Role-specific workspaces** with dashboards for administrators, doctors, patients, and staff.
 - **Hospital operations** for patients, doctors, departments, staff, rooms, admissions, and ambulances.
@@ -33,7 +33,7 @@ MediCore is a responsive, browser-based hospital management **prototype**. It br
 - **Responsive interface** designed for desktop and mobile screens.
 - **Browser persistence** for demo records using `localStorage`.
 
-## 👥 Demo accounts
+## 👥 DEMO ACCOUNTS
 
 Choose a role on the sign-in screen and use the matching credentials:
 
@@ -67,7 +67,7 @@ No package installation or build step is required.
 
 You can also open `index.html` directly in a browser.
 
-## 🧭 Workspaces
+## 🧭 WORKSPACES
 
 | Workspace | Example capabilities |
 |---|---|
@@ -85,7 +85,7 @@ Available sections and displayed records vary by role. This is demo behavior and
 - **Vanilla JavaScript** for rendering, interactions, and demo data
 - **Browser storage** (`localStorage` and `sessionStorage`) for local prototype state
 
-## 📁 Project structure
+## 📁 PROJECT STRUCTURE
 
 ```text
 Hospital-Management-System/
@@ -106,7 +106,7 @@ sessionStorage.removeItem("medicore-role");
 location.reload();
 ```
 
-## 🔒 Security and privacy
+## 🔒 SECURITY AND PRIVACY 
 
 MediCore is a front-end demonstration, not a production hospital information system. It does not provide server-side authentication, authorization, encrypted data storage, or a backend database. 
 
