@@ -16,7 +16,7 @@
 
 
 ---
-## 🏥 ABOUT
+## 🏥 About
 
 MediCore is a responsive, browser-based hospital management **prototype**. It brings patient and operational information into a single interface, with dashboards and tools tailored to four demo roles: administrator, doctor, patient, and staff.
 
