@@ -9,7 +9,7 @@
 // 4. Serves the frontend (index.html, styles.css, app.js)
 // 5. Checks the MySQL connection and starts listening
 // =====================================================================
-require('dotenv').config();
+require('dotenv').config({ path: __dirname + '/.env' });
 const path = require('path');
 const express = require('express');
 const cors = require('cors');
