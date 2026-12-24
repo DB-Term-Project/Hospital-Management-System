@@ -17,7 +17,7 @@
 // backend's full address.
 // ---------------------------------------------------------------------
 const BACKEND_URL = "http://localhost:3000";
-const API_BASE = window.location.origin === BACKEND_URL || window.location.port === "3000" ? "/api" : `${BACKEND_URL}/api`;
+const API_BASE = "/api";
 const TOKEN_KEY = "medicore-token";
 
 // Frontend section name -> backend URL
